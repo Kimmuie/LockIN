@@ -1,0 +1,14 @@
+{
+  "id": "comet-trail",
+  "indicatorId": "cursor-follower",
+  "name": "Comet Trail",
+  "description": "Leaves a fading comet tail.",
+  "price": 400,
+  "defaultUnlocked": false,
+  "shopOrder": 22,
+  "preview": "preview.svg",
+  "assets": {
+    "character": "character.svg",
+    "trail": "trail.svg"
+  }
+}

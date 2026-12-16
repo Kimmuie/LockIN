@@ -1,0 +1,13 @@
+{
+  "id": "pixel-pet-shiba",
+  "indicatorId": "virtual-pet",
+  "name": "Pixel Pet Shiba",
+  "description": "Subtle desktop dock mascot that naps during deep focus and perks up when reaching task milestones.",
+  "price": 750,
+  "defaultUnlocked": false,
+  "shopOrder": 6,
+  "preview": "preview.svg",
+  "assets": {
+    "icon": "icon.svg"
+  }
+}

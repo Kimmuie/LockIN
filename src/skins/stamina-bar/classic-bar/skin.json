@@ -1,0 +1,15 @@
+{
+  "id": "classic-bar",
+  "indicatorId": "stamina-bar",
+  "name": "Classic Bar",
+  "description": "Minimal linear bar.",
+  "price": 0,
+  "defaultUnlocked": true,
+  "shopOrder": 20,
+  "preview": "preview.svg",
+  "assets": {
+    "frame": "frame.svg",
+    "background": "bg.svg",
+    "fill": "fill.svg"
+  }
+}

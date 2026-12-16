@@ -1,0 +1,13 @@
+{
+  "id": "amber-flame",
+  "indicatorId": "focus-flame",
+  "name": "Amber Flame",
+  "description": "Deep volcanic amber telemetry HUD featuring warm thermal gradients and soft status transitions.",
+  "price": 500,
+  "defaultUnlocked": false,
+  "shopOrder": 2,
+  "preview": "preview.svg",
+  "assets": {
+    "icon": "icon.svg"
+  }
+}

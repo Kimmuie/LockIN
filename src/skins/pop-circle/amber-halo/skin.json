@@ -1,0 +1,14 @@
+{
+  "id": "amber-halo",
+  "indicatorId": "pop-circle",
+  "name": "Amber Halo",
+  "description": "Warm glowing reticle with a soft halo.",
+  "price": 0,
+  "defaultUnlocked": true,
+  "shopOrder": 40,
+  "preview": "preview.svg",
+  "assets": {
+    "target": "target.svg",
+    "hit": "hit.svg"
+  }
+}

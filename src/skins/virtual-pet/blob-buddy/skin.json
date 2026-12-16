@@ -1,0 +1,13 @@
+{
+  "id": "blob-buddy",
+  "indicatorId": "virtual-pet",
+  "name": "Blob Buddy",
+  "description": "A squishy blob companion.",
+  "price": 500,
+  "defaultUnlocked": false,
+  "shopOrder": 26,
+  "preview": "preview.svg",
+  "assets": {
+    "icon": "icon.svg"
+  }
+}

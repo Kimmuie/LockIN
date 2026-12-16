@@ -1,0 +1,14 @@
+{
+  "id": "pulse-ripple",
+  "indicatorId": "pop-circle",
+  "name": "Pulse Ripple",
+  "description": "Concentric ripples that fade outward.",
+  "price": 500,
+  "defaultUnlocked": false,
+  "shopOrder": 44,
+  "preview": "preview.svg",
+  "assets": {
+    "target": "target.svg",
+    "hit": "hit.svg"
+  }
+}

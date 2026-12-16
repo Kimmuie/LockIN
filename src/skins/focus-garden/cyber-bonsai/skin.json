@@ -1,0 +1,13 @@
+{
+  "id": "cyber-bonsai",
+  "indicatorId": "focus-garden",
+  "name": "Cyber Bonsai",
+  "description": "Minimalist botanical foliage HUD module that dynamically blossoms during uninterrupted deep focus intervals.",
+  "price": 420,
+  "defaultUnlocked": false,
+  "shopOrder": 3,
+  "preview": "preview.svg",
+  "assets": {
+    "icon": "icon.svg"
+  }
+}

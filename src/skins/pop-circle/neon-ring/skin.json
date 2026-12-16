@@ -1,0 +1,14 @@
+{
+  "id": "neon-ring",
+  "indicatorId": "pop-circle",
+  "name": "Neon Ring",
+  "description": "Double neon ring with a clean pop.",
+  "price": 450,
+  "defaultUnlocked": false,
+  "shopOrder": 43,
+  "preview": "preview.svg",
+  "assets": {
+    "target": "target.svg",
+    "hit": "hit.svg"
+  }
+}

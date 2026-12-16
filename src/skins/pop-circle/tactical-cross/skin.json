@@ -1,0 +1,14 @@
+{
+  "id": "tactical-cross",
+  "indicatorId": "pop-circle",
+  "name": "Tactical Cross",
+  "description": "Corner-bracket reticle for precise flicks.",
+  "price": 300,
+  "defaultUnlocked": false,
+  "shopOrder": 41,
+  "preview": "preview.svg",
+  "assets": {
+    "target": "target.svg",
+    "hit": "hit.svg"
+  }
+}

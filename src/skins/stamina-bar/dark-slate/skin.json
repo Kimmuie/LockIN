@@ -1,0 +1,15 @@
+{
+  "id": "dark-slate",
+  "indicatorId": "stamina-bar",
+  "name": "Dark Slate HUD",
+  "description": "Engineered dark charcoal and deep obsidian palette designed strictly to eradicate eye fatigue across multi-monitor setups.",
+  "price": 800,
+  "defaultUnlocked": false,
+  "shopOrder": 5,
+  "preview": "preview.svg",
+  "assets": {
+    "frame": "frame.svg",
+    "background": "bg.svg",
+    "fill": "fill.svg"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "zen-chime",
+  "indicatorId": "stamina-bar",
+  "name": "Zen Chime Pack",
+  "description": "Gentle singing bowl cues and subdued brass bells for session start, halfway points, and rest rotations.",
+  "price": 250,
+  "defaultUnlocked": false,
+  "shopOrder": 4,
+  "preview": "preview.svg",
+  "assets": {
+    "frame": "frame.svg",
+    "background": "bg.svg",
+    "fill": "fill.svg"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ghost-cursor",
+  "indicatorId": "cursor-follower",
+  "name": "Ghost Cursor",
+  "description": "A tiny ghost that drifts after you.",
+  "price": 600,
+  "defaultUnlocked": false,
+  "shopOrder": 23,
+  "preview": "preview.svg",
+  "assets": {
+    "character": "character.svg",
+    "trail": "trail.svg"
+  }
+}

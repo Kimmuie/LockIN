@@ -1,0 +1,15 @@
+{
+  "id": "neon-pulse",
+  "indicatorId": "stamina-bar",
+  "name": "Neon Pulse",
+  "description": "High-contrast rhythmic companion layout tailored for reactive late-night target tracking sessions.",
+  "price": 350,
+  "defaultUnlocked": false,
+  "shopOrder": 1,
+  "preview": "preview.svg",
+  "assets": {
+    "frame": "frame.svg",
+    "background": "bg.svg",
+    "fill": "fill.svg"
+  }
+}

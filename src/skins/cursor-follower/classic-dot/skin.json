@@ -1,0 +1,14 @@
+{
+  "id": "classic-dot",
+  "indicatorId": "cursor-follower",
+  "name": "Classic Dot",
+  "description": "A simple glowing chaser.",
+  "price": 0,
+  "defaultUnlocked": true,
+  "shopOrder": 21,
+  "preview": "preview.svg",
+  "assets": {
+    "character": "character.svg",
+    "trail": "trail.svg"
+  }
+}

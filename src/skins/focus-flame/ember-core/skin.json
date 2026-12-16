@@ -1,0 +1,13 @@
+{
+  "id": "ember-core",
+  "indicatorId": "focus-flame",
+  "name": "Ember Core",
+  "description": "A hotter ember variant.",
+  "price": 500,
+  "defaultUnlocked": false,
+  "shopOrder": 24,
+  "preview": "preview.svg",
+  "assets": {
+    "icon": "icon.svg"
+  }
+}

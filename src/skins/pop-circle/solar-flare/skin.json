@@ -1,0 +1,14 @@
+{
+  "id": "solar-flare",
+  "indicatorId": "pop-circle",
+  "name": "Solar Flare",
+  "description": "Radiating rays around a bright core.",
+  "price": 300,
+  "defaultUnlocked": false,
+  "shopOrder": 42,
+  "preview": "preview.svg",
+  "assets": {
+    "target": "target.svg",
+    "hit": "hit.svg"
+  }
+}

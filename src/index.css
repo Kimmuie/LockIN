@@ -1,0 +1,23 @@
+@import "@fontsource-variable/outfit";
+@import "@fontsource-variable/manrope";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html, body, #root { height: 100%; }
+
+body {
+  @apply bg-bg font-sans text-cream antialiased;
+  overflow: hidden;
+  user-select: none;
+}
+
+* { scrollbar-width: thin; scrollbar-color: #333 transparent; }
+
+:focus-visible { outline: 2px solid #f6e0a0; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

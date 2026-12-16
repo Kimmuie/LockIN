@@ -1,0 +1,13 @@
+{
+  "id": "moss-sprout",
+  "indicatorId": "focus-garden",
+  "name": "Moss Sprout",
+  "description": "Soft moss-green sprouts.",
+  "price": 300,
+  "defaultUnlocked": false,
+  "shopOrder": 25,
+  "preview": "preview.svg",
+  "assets": {
+    "icon": "icon.svg"
+  }
+}
