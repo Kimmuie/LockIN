@@ -1,9 +1,12 @@
-import { Lock, Minus, Square, X, Zap } from "lucide-react";
+import { useEffect, useState } from "react";
+import { getCurrentWindow } from "@tauri-apps/api/window";
+import { Copy, Lock, Minus, Square, X, Zap } from "lucide-react";
 import { windowAction } from "@/lib/tauri";
 import { cn } from "@/lib/cn";
 import { useNavStore } from "@/stores/navStore";
 import { useProfileStore } from "@/stores/profileStore";
 import type { Page } from "@/types";
+import { FocusAmount } from "@/components/ui/FocusAmount";
 
 const NAV: { page: Page; label: string }[] = [
   { page: "home", label: "Home" },
@@ -12,20 +15,35 @@ const NAV: { page: Page; label: string }[] = [
   { page: "stats", label: "Statistic" },
 ];
 
+function useIsMaximized() {
+  const [maximized, setMaximized] = useState(false);
+  useEffect(() => {
+    if (!("__TAURI_INTERNALS__" in window)) return; // plain browser (vite dev)
+    const win = getCurrentWindow();
+    let off: (() => void) | undefined;
+    const sync = () => void win.isMaximized().then(setMaximized);
+    sync();
+    void win.onResized(sync).then((unlisten) => (off = unlisten));
+    return () => off?.();
+  }, []);
+  return maximized;
+}
+
 export function TitleBar() {
   const page = useNavStore((s) => s.page);
   const go = useNavStore((s) => s.go);
   const balance = useProfileStore((s) => s.balance);
   // The Configure screen belongs to the Indicator tab.
   const activeTab: Page = page === "configure" ? "indicators" : page;
-  const ctl = "grid h-[45px] w-[26px] place-items-center text-cream/80 hover:text-cream";
+  const ctl = "grid h-full w-[56px] place-items-center text-cream/75 transition-colors hover:bg-raised/70 hover:text-cream";
+  const maximized = useIsMaximized();
 
   return (
-    <header data-tauri-drag-region className="flex h-[45px] shrink-0 items-center border-b border-line bg-chrome pl-3.5 pr-3">
+    <header data-tauri-drag-region className="flex h-[45px] shrink-0 items-center border-b border-line bg-chrome pl-3.5 ">
       <div data-tauri-drag-region className="flex items-center gap-2 pr-4 font-display text-[19px] font-semibold tracking-tight">
-        <Lock size={19} strokeWidth={1.6} className="pointer-events-none" />
         <span className="pointer-events-none">Lock<span className="text-accent">IN</span></span>
       </div>
+
       <nav className="flex items-center gap-1">
         {NAV.map((n) => (
           <button
@@ -37,15 +55,30 @@ export function TitleBar() {
           </button>
         ))}
       </nav>
+
       <div data-tauri-drag-region className="flex-1 self-stretch" />
-      <div className="mr-4 flex items-center gap-1 rounded-full border border-line bg-bg/60 px-3 py-[5px] text-[14px]">
-        <Zap size={15} className="text-accent" strokeWidth={1.8} />
-        <span className="font-semibold tabular-nums">{balance.toLocaleString()}</span>
-        <span className="text-cream/75">Focus</span>
+
+      <FocusAmount value={balance} className="rounded-full border border-line bg-bg/60 text-[15px] font-semibold px-3 py-1 mr-3" />
+
+      <div className="flex h-full items-center">
+        <button aria-label="Minimize" className={ctl} onClick={() => void windowAction("minimize")}>
+          <Minus size={17} />
+        </button>
+        <button
+          aria-label={maximized ? "Restore" : "Maximize"}
+          className={ctl}
+          onClick={() => void windowAction("toggleMaximize")}
+        >
+          {maximized ? <Copy size={13} className="-scale-x-100" /> : <Square size={13} />}
+        </button>
+        <button
+          aria-label="Close"
+          className={cn(ctl, "hover:bg-[#e81123] hover:text-white")}
+          onClick={() => void windowAction("close")}
+        >
+          <X size={17} />
+        </button>
       </div>
-      <button aria-label="Minimize" className={ctl} onClick={() => void windowAction("minimize")}><Minus size={17} /></button>
-      <button aria-label="Maximize" className={ctl} onClick={() => void windowAction("toggleMaximize")}><Square size={13} /></button>
-      <button aria-label="Close" className={ctl} onClick={() => void windowAction("close")}><X size={17} /></button>
     </header>
   );
 }

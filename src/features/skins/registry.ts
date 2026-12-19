@@ -5,8 +5,8 @@ import type { Skin, SkinManifest } from "./types";
  * Central skin registry. Skins are discovered automatically from `src/skins/<indicator>/<skin>/skin.json`
  * — no TypeScript change is needed to add one. Gameplay code never sees file paths, only `Skin` objects.
  */
-const manifests = import.meta.glob<SkinManifest>("/src/skins/*/*/skin.json", { eager: true, import: "default" });
-const assetUrls = import.meta.glob<string>("/src/skins/**/*.{svg,png,webp}", { eager: true, import: "default", query: "?url" });
+const manifests = import.meta.glob<SkinManifest>("../../skins/*/*/skin.json", { eager: true, import: "default" });
+const assetUrls = import.meta.glob<string>("../../skins/**/*.{svg,png,webp}", { eager: true, import: "default", query: "?url" });
 
 export function buildSkins(
   manifestMap: Record<string, SkinManifest>,

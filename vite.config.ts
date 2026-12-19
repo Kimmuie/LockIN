@@ -8,6 +8,13 @@ export default defineConfig({
   resolve: { alias: { "@": path.resolve(__dirname, "src") } },
   clearScreen: false,
   server: { port: 1420, strictPort: true, watch: { ignored: ["**/src-tauri/**"] } },
-  build: { target: "es2021", chunkSizeWarningLimit: 900 },
+  build: {
+    target: "es2021",
+    chunkSizeWarningLimit: 900,
+    // Two pages: the main app and the transparent per-monitor overlay.
+    rollupOptions: {
+      input: { main: path.resolve(__dirname, "index.html"), overlay: path.resolve(__dirname, "overlay.html") },
+    },
+  },
   test: { environment: "node", include: ["src/**/*.test.ts"] },
 });

@@ -8,7 +8,6 @@ export interface SessionRow {
   duration: string;
   indicator: string;
   yield: number | null;
-  failPenalty: number | null;
   state: "Completed" | "Interrupted";
 }
 
@@ -25,9 +24,9 @@ export const USAGE = [
 ];
 
 export const RECENT: SessionRow[] = [
-  { name: "-", timestamp: "Today, 15:45", duration: "45m 00s", indicator: "Pop Circle", yield: 60, failPenalty: null, state: "Completed" },
-  { name: "-", timestamp: "Today, 11:20", duration: "60m 00s", indicator: "Stamina Bar", yield: 85, failPenalty: null, state: "Completed" },
-  { name: "Sprint: Bug Triage", timestamp: "Yesterday, 19:10", duration: "25m 00s", indicator: "Cursor Follower", yield: 30, failPenalty: null, state: "Completed" },
-  { name: "Code Review & Refactor", timestamp: "Yesterday, 14:00", duration: "45m 00s", indicator: "Focus Garden", yield: 60, failPenalty: null, state: "Completed" },
-  { name: "API Integration", timestamp: "May 14, 09:30", duration: "18m 12s", indicator: "Pop Circle", yield: null, failPenalty: 25, state: "Interrupted" },
+  { name: "-", timestamp: "Today, 15:45", duration: "45m 00s", indicator: "Pop Circle", yield: 60, state: "Completed" },
+  { name: "-", timestamp: "Today, 11:20", duration: "60m 00s", indicator: "Stamina Bar", yield: 85, state: "Completed" },
+  { name: "Sprint: Bug Triage", timestamp: "Yesterday, 19:10", duration: "25m 00s", indicator: "Cursor Follower", yield: 30, state: "Completed" },
+  { name: "Code Review & Refactor", timestamp: "Yesterday, 14:00", duration: "45m 00s", indicator: "Focus Garden", yield: 60, state: "Completed" },
+  { name: "API Integration", timestamp: "May 14, 09:30", duration: "18m 12s", indicator: "Pop Circle", yield: -25, state: "Interrupted" },
 ];
